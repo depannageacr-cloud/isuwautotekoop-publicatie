@@ -1,0 +1,6 @@
+DirectoryIndex index.html
+RewriteEngine On
+RewriteRule ^(?:\.git|README\.md)(?:/|$) - [R=404,L]
+RewriteRule ^export-wagens/?$ /exportwagens/ [R=301,L]
+# Canonical host and HTTPS rules must be enabled only after staging and SSL validation.
+RewriteRule ^wij-kopen-auto-s-in-oost-vlaanderen-auto-verkopen-bel-0474-07-51-76/?$ /wij-kopen-auto-s-in-oost-vlaanderen/ [R=301,L]
